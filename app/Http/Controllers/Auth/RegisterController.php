@@ -28,7 +28,7 @@ class RegisterController extends Controller
             'fakultas_id' => ['required', 'exists:fakultas,id'],
             'jurusan_id' => ['required', 'exists:jurusans,id'],
             'password' => ['required', 'min:6', 'confirmed'],
-            'g-recaptcha-response' => 'required|captcha',
+            // 'g-recaptcha-response' => 'required|captcha',
         ]);
 
         User::create([

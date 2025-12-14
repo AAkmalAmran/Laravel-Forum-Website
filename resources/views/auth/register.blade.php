@@ -120,7 +120,7 @@
                     class="mt-1 w-full px-4 py-2 border rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
             </div>
 
-            {{-- Tambahkan Bagian reCAPTCHA di sini --}}
+            <!-- {{-- Tambahkan Bagian reCAPTCHA di sini --}}
             <div class="mb-8"> {{-- Memberi margin bottom sebelum tombol submit --}}
                 {!! NoCaptcha::display() !!}
                 @if ($errors->has('g-recaptcha-response'))
@@ -129,7 +129,7 @@
                     </p>
                 @endif
             </div>
-            {{-- Akhir Bagian reCAPTCHA --}}
+            {{-- Akhir Bagian reCAPTCHA --}} -->
 
             <div class="flex justify-center items-center">
                 <button type="submit"

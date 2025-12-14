@@ -57,7 +57,7 @@
                 <label for="remember" class="text-sm text-gray-600">Remember Me</label>
             </div>
 
-            {{-- Tambahkan reCAPTCHA di sini --}}
+            <!-- {{-- Tambahkan reCAPTCHA di sini --}}
             <div class="mb-6 flex justify-center">
                 {!! NoCaptcha::display() !!}
             </div>
@@ -65,7 +65,7 @@
                 <p class="text-red-500 text-sm mt-1 text-center">
                     <strong>{{ $errors->first('g-recaptcha-response') }}</strong>
                 </p>
-            @endif
+            @endif -->
 
             <div class="flex justify-center items-center">
                 <button type="submit"
